@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Developer Tools",
+      "description": "Developer tool skill for this repository.",
+      "skills": [
+        "claude-code-cli"
+      ]
+    }
+  ]
+}
